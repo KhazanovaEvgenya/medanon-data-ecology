@@ -1,0 +1,312 @@
+[
+  {
+    "file": ".dockerignore",
+    "sha256": "e01cce865281d98e4b19dfea39b655b31c18a67ed4a50c0b18705d8319541ac9",
+    "bytes": 227
+  },
+  {
+    "file": ".env.example",
+    "sha256": "270e721198e1f4f100c8c086e912d949547f8162d274cbaf7d3d2d82dd4cc96f",
+    "bytes": 469
+  },
+  {
+    "file": "alembic.ini",
+    "sha256": "88328bc28948a78d578e6c9c0eb62370582b93e4c3ff9900b38c1b27daa52f7e",
+    "bytes": 155
+  },
+  {
+    "file": "artifacts/experiments/runs.csv",
+    "sha256": "4d32ff6c743be1efc207410d7d2a0f28c1226f6de75472a19f3abeea6f5ccbaa",
+    "bytes": 10371
+  },
+  {
+    "file": "artifacts/experiments/runs.json",
+    "sha256": "c78940c47d76cf78c4c8f6774433205a14d461da2990af612ebfb0986743c8a4",
+    "bytes": 30374
+  },
+  {
+    "file": "artifacts/experiments/summary.csv",
+    "sha256": "33ce4c80c33e2b894161e1beb4ef87bd48daf333bd18cf730c24989d4fd39cd1",
+    "bytes": 1777
+  },
+  {
+    "file": "artifacts/experiments/summary.json",
+    "sha256": "70995e813d0d1092a4502075a3f0cc4c831d84f184a0dc869835ea0470fd58b4",
+    "bytes": 3761
+  },
+  {
+    "file": "backend/medanon/__init__.py",
+    "sha256": "9c557423761f1715f07f71fe05c12c58ad3174ecb2a620ddd7bc7b27ff4e0a1d",
+    "bytes": 82
+  },
+  {
+    "file": "backend/medanon/database.py",
+    "sha256": "b70463a8a5b04681add5ddb9c9f9933663b182e3237afcce2da99aa38f13e8f3",
+    "bytes": 1773
+  },
+  {
+    "file": "backend/medanon/engine.py",
+    "sha256": "3ff9d1c9bbdc6577cc47c81df127d23ec6c6a9a984dd8c73f538cf01cc9fa895",
+    "bytes": 9558
+  },
+  {
+    "file": "backend/medanon/hierarchies.py",
+    "sha256": "1ace0f338c54282ba354bad62a2af8c25c20a6b1233633883ae982ea5e395a53",
+    "bytes": 7024
+  },
+  {
+    "file": "backend/medanon/ingestion.py",
+    "sha256": "bffbd011f84753ca0fd3746fd1f1b1391040db71dc444bf95265899cc32a8f78",
+    "bytes": 6351
+  },
+  {
+    "file": "backend/medanon/main.py",
+    "sha256": "64e15404c426263a5db49513d2c5a7237bf0bf0346f9d3e5d535b22c2700267a",
+    "bytes": 9845
+  },
+  {
+    "file": "backend/medanon/schemas.py",
+    "sha256": "62f58bce0904e6a8a7ea6560d5596504533ea005ae30e8ef018b94ab07a3980f",
+    "bytes": 1237
+  },
+  {
+    "file": "backend/medanon/store.py",
+    "sha256": "cc7846d8c3a90bc02f2bb733124070366c1116cf5152d5fe0db7c4cbc988d155",
+    "bytes": 2632
+  },
+  {
+    "file": "backend/medanon/synthetic.py",
+    "sha256": "4ad23d33b46f11c9f5b270c592e7b8b588f0710102d3c3b4bbf1a001ef3739f6",
+    "bytes": 2004
+  },
+  {
+    "file": "backend/medanon_lab.egg-info/dependency_links.txt",
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "bytes": 1
+  },
+  {
+    "file": "backend/medanon_lab.egg-info/PKG-INFO",
+    "sha256": "604c7ad842b79b52fbe1a27f7691c9632556437d3f50c1958a7a7182e5ae63f5",
+    "bytes": 802
+  },
+  {
+    "file": "backend/medanon_lab.egg-info/requires.txt",
+    "sha256": "ba79f7aa1003860ee5eb915ae37aa708e9524dcedda763a344069f5681762ee4",
+    "bytes": 265
+  },
+  {
+    "file": "backend/medanon_lab.egg-info/SOURCES.txt",
+    "sha256": "d63c47505cdede01a51163cdcd41ac957352c90c5b41f8c180ddf50849110da6",
+    "bytes": 256
+  },
+  {
+    "file": "backend/medanon_lab.egg-info/top_level.txt",
+    "sha256": "1ab16d46ddd9809e62ccee37e6789ac57ebe3a6df63841b1b117cdde85620570",
+    "bytes": 8
+  },
+  {
+    "file": "compose.yaml",
+    "sha256": "0e76c7746318a48dcc4af4cc95890c3cb8dbe2771f4a15e8b4b0f158b49510c0",
+    "bytes": 958
+  },
+  {
+    "file": "demo/LICENSE.txt",
+    "sha256": "b14529db6de6ec0a90db6fe6b38b0d6956a10f124a2f81c802ae9505a249d25e",
+    "bytes": 562
+  },
+  {
+    "file": "demo/medical_synthetic_1000.csv",
+    "sha256": "60c97d9c086f47b687672769623480a35b0864748f64edf4cf9b07718b45aa4e",
+    "bytes": 184825
+  },
+  {
+    "file": "demo/medical_synthetic_1000.xlsx",
+    "sha256": "e51bd9e1f6af148ad309a7a06dc57b60800c805781dc26d16d936f170afe4d00",
+    "bytes": 62816
+  },
+  {
+    "file": "Dockerfile",
+    "sha256": "d805e2f30fa6a7ff58b04a80a907bc5e0310b697119dd0019bd79bf32cb9a22c",
+    "bytes": 777
+  },
+  {
+    "file": "docs/algorithms.md",
+    "sha256": "ee6333986952839abb537c885e64a23225b9534ccda0cdb41d4a51b7cdc0bd93",
+    "bytes": 13022
+  },
+  {
+    "file": "docs/architecture.md",
+    "sha256": "83811ef058822d7b5d26e826af43e7bb4fdcb39c8a7ee7e67de32b1594cac860",
+    "bytes": 4826
+  },
+  {
+    "file": "docs/diagrams/algorithm.png",
+    "sha256": "20e3fd3d34b7918718f00eb1e7c403f588e93b6763846ada489ae90defa69332",
+    "bytes": 92753
+  },
+  {
+    "file": "docs/diagrams/algorithm.svg",
+    "sha256": "24498bb28496e7d96a0b3f14ce08362675ca92cd61a86cc9d90e3bffe74a46a3",
+    "bytes": 85879
+  },
+  {
+    "file": "docs/diagrams/architecture.png",
+    "sha256": "d5b0be17bec239e1ba591c5f989cbf745f692548fa004d8b4d89aab2ea64bc22",
+    "bytes": 79611
+  },
+  {
+    "file": "docs/diagrams/architecture.svg",
+    "sha256": "2441aba30213901d5ac3c239aa2f59581238203dc3204d1e6d160beae147c108",
+    "bytes": 86481
+  },
+  {
+    "file": "docs/requirements.md",
+    "sha256": "dc2ebb395e4c722409992fcd755a2de62b0147b6685be07ed9d64b55c696a75f",
+    "bytes": 7518
+  },
+  {
+    "file": "docs/user-guide.md",
+    "sha256": "78bca6f92d49d1b2c5f153a3440e2a6d20a8ee23d910b172f6d39bff6703c4e4",
+    "bytes": 10664
+  },
+  {
+    "file": "docs/validation.md",
+    "sha256": "e51f6d10fd87518db9420ee863f290c07bf88030841373034c6386f995941a20",
+    "bytes": 7476
+  },
+  {
+    "file": "frontend/e2e/workflow.spec.ts",
+    "sha256": "0a708cc3dd4f4d1d357ce482301bb213b0f6c44eeb82d6807d88dbad5d7a5a92",
+    "bytes": 3894
+  },
+  {
+    "file": "frontend/index.html",
+    "sha256": "370033e57acddf350ae3b1486c91a588a7c657a7518944c28abc726b4530aba3",
+    "bytes": 352
+  },
+  {
+    "file": "frontend/package.json",
+    "sha256": "5fd30be84e4cbf422ca46ba62acbc1093dd7fe70d8d779eae16999e1d730c64c",
+    "bytes": 502
+  },
+  {
+    "file": "frontend/playwright.config.ts",
+    "sha256": "f3b0e4b51102dd6be25779dbd738b39ef1625e295790ddaa692eb2db1a3fda3e",
+    "bytes": 394
+  },
+  {
+    "file": "frontend/pnpm-lock.yaml",
+    "sha256": "6e0a8e2c572beee0086ab14526b9a3503c5c4bc4fa6615d570a084e2aea4452c",
+    "bytes": 48837
+  },
+  {
+    "file": "frontend/pnpm-workspace.yaml",
+    "sha256": "d6d0c24446d91ef762d37c6ba801bb516e65d7055aa9f8027fcd457409a97ce1",
+    "bytes": 50
+  },
+  {
+    "file": "frontend/src/App.tsx",
+    "sha256": "6f96673759d59416a12067913cfbcfc1ddb8a93ddd35b1de1f78ca84cb78ed15",
+    "bytes": 31110
+  },
+  {
+    "file": "frontend/src/main.tsx",
+    "sha256": "6531bcb6e7b4290d3307cf51dff9a0ae1ece9c9802a4e48fb0e8c13841b13a9d",
+    "bytes": 223
+  },
+  {
+    "file": "frontend/src/styles.css",
+    "sha256": "ba25936126d0ed8f73ea0a0817d01b11ff6403ed00347f6db426cbe89bc3a7a8",
+    "bytes": 18625
+  },
+  {
+    "file": "frontend/tsconfig.json",
+    "sha256": "6f0e8ad29dabd39c1bc0f1aad0d42111205f3b53b8f85404ffe4479db9ff4fe2",
+    "bytes": 305
+  },
+  {
+    "file": "frontend/vite.config.ts",
+    "sha256": "9cb77537d75eeaf8dfe8ddbc5d3bbe9d9f25134ff6d82575a51aa58f6564b9eb",
+    "bytes": 178
+  },
+  {
+    "file": "migrations/env.py",
+    "sha256": "c848a0cc8b97fd42791fff9b5dba03cc32fec788ee3d1b711760c56088f03548",
+    "bytes": 536
+  },
+  {
+    "file": "migrations/script.py.mako",
+    "sha256": "be064d949a84b71413dadebe0184c971bf4e2994834689e36fe26c4791ad6d86",
+    "bytes": 290
+  },
+  {
+    "file": "migrations/versions/001_operations.py",
+    "sha256": "839ddc754ed4054441d8196e3eb69b5624c269a0b3fc52ec6f098c83453db3b5",
+    "bytes": 1014
+  },
+  {
+    "file": "pyproject.toml",
+    "sha256": "2e793ed5f468759ac124a338bef84e02d08fb606d626e7057d0eb960337dad52",
+    "bytes": 875
+  },
+  {
+    "file": "README.md",
+    "sha256": "e38f0cf54083ab9740fa3d15abdb7f9a4e255a7910cc1b8fbf155d9666c7459b",
+    "bytes": 13042
+  },
+  {
+    "file": "references.bib",
+    "sha256": "e3b55a418a82d9cdbf514f696961cc1da31af6c60c054abb2d0d3d0f4b1be28b",
+    "bytes": 9130
+  },
+  {
+    "file": "requirements.lock",
+    "sha256": "bb352937b182a6877d3a0e592e4f571129f9d03acf9d73be2c786f37ee448182",
+    "bytes": 968
+  },
+  {
+    "file": "scripts/algorithm_diagram.py",
+    "sha256": "174a3410f050cfe3d8577c331ff5a655b1c0b51d354d70e8937695eef7eb854c",
+    "bytes": 2888
+  },
+  {
+    "file": "scripts/architecture_diagram.py",
+    "sha256": "c47d8db328ddf54c5db32b62d374cbae2e2ff1f4dcc7f8f4959395f97b7664b4",
+    "bytes": 2293
+  },
+  {
+    "file": "scripts/experiments.py",
+    "sha256": "e31d8a9433a0cdcddfdd1daa8da769e38e4c8da9a8796f680226a81f929c830a",
+    "bytes": 5675
+  },
+  {
+    "file": "scripts/generate_demo.py",
+    "sha256": "3a3fd3724ffcff3152e671e33344b9086a5d74a55331241b667cbc759bca6e3c",
+    "bytes": 625
+  },
+  {
+    "file": "sources.json",
+    "sha256": "ffb2d16e429a98d5343fed4623d6ff74ab2498d7494b0d1569c8041171009b77",
+    "bytes": 185132
+  },
+  {
+    "file": "tests/conftest.py",
+    "sha256": "c5cf950e98734dc9f66565e8621523c34837a367e3571e8e5b871328c6a3d6c8",
+    "bytes": 745
+  },
+  {
+    "file": "tests/test_api.py",
+    "sha256": "dc4846b6a715d9b54154c92518aca6db463692c6837d44e289c0d3441a6b7473",
+    "bytes": 4273
+  },
+  {
+    "file": "tests/test_engine.py",
+    "sha256": "71ef24f47b0d2cb1b8eef74210de32833544044030bda72dd30d4515ef8c0d8a",
+    "bytes": 8165
+  },
+  {
+    "file": "tests/test_postgres.py",
+    "sha256": "af751bf9829d61fb09a33eb5ff2d898f20a19840bab44fb32733f7b16c2445c3",
+    "bytes": 1194
+  }
+]
